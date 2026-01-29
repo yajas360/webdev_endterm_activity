@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MindShift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+  <div class="game">
+    <header>
+      <h1>MindShift</h1>
+      <p class="subtitle">Adapt fast. Think smarter. Score higher.</p>
+    </header>
+
+    <div class="hud">
+      <span>Score: <b id="score">0</b></span>
+      <span>Time: <b id="time">60</b>s</span>
+    </div>
+
+    <p class="high-score">
+      🏆 High Score: <b id="highScore">0</b>
+    </p>
+
+    <p id="rule" class="current-rule">Click Start to begin</p>
+
+    <div class="board" id="board"></div>
+
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <aside class="rules-panel">
+    <h2>🎮 Game Rules</h2>
+    <ul>
+      <li>✔ Follow the <b>current rule</b></li>
+      <li>❌ Wrong click = <b>−2 seconds</b></li>
+      <li>🔥 Bigger valid number = <b>more points</b></li>
+      <li>🎨 Only <b>RED</b> & <b>BLUE</b> cards</li>
+      <li>⏱ Game ends at <b>0 seconds</b></li>
+      <li>🔄 Rules change every <b>5 seconds</b></li>
+    </ul>
+  </aside>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
